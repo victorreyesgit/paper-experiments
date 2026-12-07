@@ -1,0 +1,9 @@
+# large data stays out of the repo
+*.npy
+*.npz
+*.h5
+*.pkl
+data/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
