@@ -1,0 +1,9 @@
+# closneigh_e02: radius of probability p at the centre of the uniform unit D-ball
+id: closneigh_e02
+question: "How does r_0(p) = p^(1/D) depend on the dimension D (centre of the uniform unit D-ball)?"
+seed: null          # exact curves, no randomness
+params:
+  dims: [1, 2, 5, 10, 20]
+  p_linear: [0.0, 1.0]      # left panel, linear axes
+  p_log: [1.0e-4, 1.0]      # right panel, log-log axes
+  figsize: [7.2, 3.0]

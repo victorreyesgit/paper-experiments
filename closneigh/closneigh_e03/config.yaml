@@ -1,0 +1,13 @@
+# closneigh_e03: radius of probability p at the pole of a normalised geodesic cap of S^d
+id: closneigh_e03
+question: "How does curvature change r_0(p)? Geodesic ball of angle theta around the pole of S^d, rescaled to geodesic radius 1 (curvature theta^2), uniform measure, geodesic distance."
+seed: null          # exact up to quadrature, no randomness
+params:
+  d: 5
+  thetas: [0.0, 0.7853981633974483, 1.5707963267948966, 3.141592653589793]   # flat, pi/4, pi/2, pi
+  labels: ["flat", "$\\theta=\\pi/4$", "$\\theta=\\pi/2$", "$\\theta=\\pi$"]
+  colors: ["#440154", "#31688e", "#35b779", "#b5de2b"]
+  grid_points: 40001        # trapezoid rule for F_0, then interpolation for r_0
+  p_linear: [0.0, 1.0]
+  p_log: [1.0e-4, 1.0]
+  figsize: [7.2, 3.0]

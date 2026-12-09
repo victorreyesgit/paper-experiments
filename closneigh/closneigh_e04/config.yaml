@@ -1,0 +1,13 @@
+# closneigh_e04: radius of probability p in the uniform unit square, three centres
+id: closneigh_e04
+question: "How does a border change r_c(p)? Uniform unit square, Euclidean distance, centre vs near a corner vs corner."
+seed: null          # deterministic quadrature, no randomness
+params:
+  centres: [[0.5, 0.5], [0.1, 0.1], [0.0, 0.0]]
+  labels: ["centre $(0.5,0.5)$", "near corner $(0.1,0.1)$", "corner $(0,0)$"]
+  colors: ["#31688e", "#35b779", "#fde725"]
+  n_radii: 5000             # radii from 0 to the distance to the farthest corner
+  border_level: 0.031415926535897934   # pi * 0.1^2: ball of (0.1,0.1) reaches the border (dashed line)
+  p_linear: [0.0, 1.0]
+  p_log: [1.0e-4, 1.0]
+  figsize: [7.2, 3.0]
